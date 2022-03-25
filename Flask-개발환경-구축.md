@@ -1,76 +1,76 @@
 # Python 설치하기
 
-1. https://www.python.org/ 접속 및 설치파일 다운로드
+**1. https://www.python.org/ 접속 및 설치파일 다운로드**
 
 ![image](https://user-images.githubusercontent.com/76911564/160039170-05641684-dee3-4066-90db-93b8450bdaff.png)
 
-2. 설치파일 실행<br>
+**2. 설치파일 실행**<br>
 본격적으로 설치 작업을 하기 전에 반드시 아래쪽에 있는 <Add Python 3.8 to PATH> 옵션을 선택 후 <Install Now> 선택<br>
 
-![image](https://user-images.githubusercontent.com/76911564/160040660-111482f2-7890-4b19-b258-b6a4cf73e11b.png)
+![image](https://user-images.githubusercontent.com/76911564/160040660-111482f2-7890-4b19-b258-b6a4cf73e11b.png)<br>
 
-> 파이썬이 설치된 경로를 시스템이 인식해야 명령 프롬프트 어느 위치에서나 python 명령을 실행할 수 있음
-> 따라서 Add Python 3.8 to PATH 옵션을 체크했는지 반드시 확인하고 설치 필요
+> 파이썬이 설치된 경로를 시스템이 인식해야 명령 프롬프트 어느 위치에서나 python 명령을 실행할 수 있음<br>
+> 따라서 Add Python 3.8 to PATH 옵션을 체크했는지 반드시 확인하고 설치 필요<br>
 
+<br>
+**3. Python 설치 확인하기**<br>
 
-3. Python 설치 확인하기
-
-![image](https://user-images.githubusercontent.com/76911564/160041675-a7822b6d-c85e-453d-9b91-4910707002be.png)
-
-
-
+![image](https://user-images.githubusercontent.com/76911564/160041675-a7822b6d-c85e-453d-9b91-4910707002be.png)<br>
+<br>
+<br>
+<br>
 # Flask 개발환경 준비
 
-1. 가상환경
+**1. 가상환경**<br>
 
-하나의 데스크톱 안에 독립된 가상 환경을 여러 개 만들 수 있음
-즉, 프로젝트 P-1을 위해 가상 환경 V-1을 만든 다음 파이썬 2.7 버전을 설치하고, 프로젝트 P-2를 위해 가상 환경 V-2를 만든 다음 파이썬 3.8버전을 설치해서 사용 가능
+하나의 데스크톱 안에 독립된 가상 환경을 여러 개 만들 수 있음<br>
+즉, 프로젝트 P-1을 위해 가상 환경 V-1을 만든 다음 파이썬 2.7 버전을 설치하고, 프로젝트 P-2를 위해 가상 환경 V-2를 만든 다음 파이썬 3.8버전을 설치해서 사용 가능<br>
 
-<img width="579" alt="image" src="https://user-images.githubusercontent.com/76911564/160053559-d573e857-6eec-4f89-bf29-8c0e98c1ec96.png">
+<img width="579" alt="image" src="https://user-images.githubusercontent.com/76911564/160053559-d573e857-6eec-4f89-bf29-8c0e98c1ec96.png"><br>
 
+<br>
+**2. 가상환경 디렉터리 생성**<br>
 
-2. 가상환경 디렉터리 생성
+가상환경을 생성할 임의의 디렉토리 지정<br>
 
-가상환경을 생성할 임의의 디렉토리 지정
+**3. 가상환경 생성하기**<br>
 
-3. 가상환경 생성하기
+명령에서 python -m venv는 파이썬 모듈 중 venv라는 모듈을 사용한다는 의미<br>
+그 뒤의 myproject는 여러분이 생성할 가상 환경의 이름<br>
 
-명령에서 python -m venv는 파이썬 모듈 중 venv라는 모듈을 사용한다는 의미
-그 뒤의 myproject는 여러분이 생성할 가상 환경의 이름
+![image](https://user-images.githubusercontent.com/76911564/160054407-bccc0403-5927-41d6-8b4f-29c9c2e0563a.png)<br>
 
-![image](https://user-images.githubusercontent.com/76911564/160054407-bccc0403-5927-41d6-8b4f-29c9c2e0563a.png)
+명령이 정상적으로 실행된 경우 수순 2에서 지정한 디렉터리 아래에 myproject라는 디렉터리가 생성되며 이 폴더가 가상환경이 됨<br>
 
-명령이 정상적으로 실행된 경우 수순 2에서 지정한 디렉터리 아래에 myproject라는 디렉터리가 생성되며 이 폴더가 가상환경이 됨
+**4. 가상환경진입하기**<br>
 
-4. 가상환경진입하기
+생성한 가상 환경 폴더 > Scripts > activate 실행<br>
 
-생성한 가상 환경 폴더 > Scripts > activate 실행
+![image](https://user-images.githubusercontent.com/76911564/160054770-f948311d-012b-4bd7-b381-390510d5ec86.png)<br>
 
-![image](https://user-images.githubusercontent.com/76911564/160054770-f948311d-012b-4bd7-b381-390510d5ec86.png)
+왼쪽에 (프로젝트이름) 이라는 프롬프트가 추가되서 표시되면 정상적으로 가상환경 진입<br>
 
-왼쪽에 (프로젝트이름) 이라는 프롬프트가 추가되서 표시되면 정상적으로 가상환경 진입
+![image](https://user-images.githubusercontent.com/76911564/160054796-95f6d16d-07b6-4922-8447-b2a31dc6720e.png)<br>
 
-![image](https://user-images.githubusercontent.com/76911564/160054796-95f6d16d-07b6-4922-8447-b2a31dc6720e.png)
+**5. 가상환경 벗어나기**<br>
 
-5. 가상환경 벗어나기
+가상환경에 진입한 상태에서 deactivate 실행<br>
 
-가상환경에 진입한 상태에서 deactivate 실행
+![image](https://user-images.githubusercontent.com/76911564/160055027-d86802f3-a79c-446d-ab7e-1a0b4a29772a.png)<br>
 
-![image](https://user-images.githubusercontent.com/76911564/160055027-d86802f3-a79c-446d-ab7e-1a0b4a29772a.png)
+<br>
+<br><br>
 
+# Flask 설치<br>
 
+**1. 가상환경 진입**<br>
 
+생성한 가상 환경 폴더 > Scripts > activate 실행<br>
 
-# Flask 설치
+**2. 가상 환경에서 플라스크 설치하기**<br>
 
-1. 가상환경 진입
+진입한 가상환경에서 pip install Flask 실행<br>
 
-생성한 가상 환경 폴더 > Scripts > activate 실행
-
-2. 가상 환경에서 플라스크 설치하기
-
-진입한 가상환경에서 pip install Flask 실행
-
-![image](https://user-images.githubusercontent.com/76911564/160055248-283c2dbe-4844-4d92-a8e3-dbf79ed74c1e.png)
+![image](https://user-images.githubusercontent.com/76911564/160055248-283c2dbe-4844-4d92-a8e3-dbf79ed74c1e.png)<br>
 
 
