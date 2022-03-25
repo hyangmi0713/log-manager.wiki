@@ -101,3 +101,52 @@ https://www.jetbrains.com/ko-kr/pycharm/download/#section=windows<br>
 ![image](https://user-images.githubusercontent.com/76911564/160057828-36e4e875-c6f8-4d91-981f-786f5cbb8883.png)
 
 
+<br>
+<br><br>
+
+# 프로젝트 생성하기
+
+**1. myproject 폴더에 "pybo.py" 파일 생성**
+
+```
+from flask import Flask
+app = Flask(__name__)
+
+@app.route('/')
+def hello_pybo():
+    return 'Hello, Pybo!'
+```
+
+
+<br>
+<br><br>
+
+# Flask 서버 실행
+
+**1. 생성한 가상환경에 진입하여 flask run 실행**
+
+![image](https://user-images.githubusercontent.com/76911564/160062009-e6a50ac5-bc1e-42e2-b109-7010008eee7c.png)
+
+
+"FLASK_APP" 환경 변수 설정이 되어 있지 않아 에러 발생
+
+
+**2. "FLASK_APP" 환경 변수 설정**
+
+"FLASK_APP"에 pybo(생성한 프로젝트의 파일명) 어플리케이션 지정 후 플라스크 서버 재실행
+
+![image](https://user-images.githubusercontent.com/76911564/160062996-5e97e979-37d0-46a9-831c-a53e016f0ebf.png)
+
+
+**3. 플라스크 서버를 개발 환경으로 실행하기**
+
+ctrl+c를 눌러 구동 중인 플라스크 서버 중지<br>
+
+"set FLASK_ENV=development" 실행
+
+![image](https://user-images.githubusercontent.com/76911564/160063414-a09b2d4d-af95-4d22-82e6-2233ca3e59ca.png)
+
+
+**4. 웹 브라우저에서 localhost:5000 동작확인**
+
+![image](https://user-images.githubusercontent.com/76911564/160063520-1ffb23c2-24b2-44ba-9699-7c260a640bd8.png)
