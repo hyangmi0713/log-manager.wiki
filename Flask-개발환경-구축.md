@@ -13,6 +13,7 @@
 > 따라서 Add Python 3.8 to PATH 옵션을 체크했는지 반드시 확인하고 설치 필요<br>
 
 <br>
+
 **3. Python 설치 확인하기**<br>
 
 ![image](https://user-images.githubusercontent.com/76911564/160041675-a7822b6d-c85e-453d-9b91-4910707002be.png)<br>
@@ -29,7 +30,9 @@
 <img width="579" alt="image" src="https://user-images.githubusercontent.com/76911564/160053559-d573e857-6eec-4f89-bf29-8c0e98c1ec96.png"><br>
 
 <br>
+
 **2. 가상환경 디렉터리 생성**<br>
+
 
 가상환경을 생성할 임의의 디렉토리 지정<br>
 
