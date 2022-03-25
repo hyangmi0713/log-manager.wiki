@@ -76,4 +76,28 @@
 
 ![image](https://user-images.githubusercontent.com/76911564/160055248-283c2dbe-4844-4d92-a8e3-dbf79ed74c1e.png)<br>
 
+<br>
+<br><br>
+
+# PyCharm 설치
+
+**1. PyCharm 설치파일 다운로드 후 설치하기**<br>
+
+https://www.jetbrains.com/ko-kr/pycharm/download/#section=windows<br>
+
+![image](https://user-images.githubusercontent.com/76911564/160056451-d20c6451-1f4d-44ab-8528-95c1c4a7d5bb.png)<br>
+
+
+
+**2. 생성한 가상환경 프로젝트 열기**<br>
+
+![image](https://user-images.githubusercontent.com/76911564/160057649-b050101d-fe15-4d71-9c35-a4427d1ce751.png)
+
+
+**3. 파이참 인터프리터 설정하기**<br>
+
+[File > Settings]에서 해당 프로젝트의 "Python Interpreter"가 생성한 가상환경으로 지정되어 있는지 확인 
+
+![image](https://user-images.githubusercontent.com/76911564/160057828-36e4e875-c6f8-4d91-981f-786f5cbb8883.png)
+
 
