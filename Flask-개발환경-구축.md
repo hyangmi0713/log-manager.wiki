@@ -150,3 +150,6 @@ ctrl+c를 눌러 구동 중인 플라스크 서버 중지<br>
 **4. 웹 브라우저에서 localhost:5000 동작확인**
 
 ![image](https://user-images.githubusercontent.com/76911564/160063520-1ffb23c2-24b2-44ba-9699-7c260a640bd8.png)
+
+
+[출처] https://wikidocs.net/80350
