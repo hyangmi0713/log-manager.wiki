@@ -21,4 +21,56 @@
 
 # Flask 개발환경 준비
 
+1. 가상환경
+
+하나의 데스크톱 안에 독립된 가상 환경을 여러 개 만들 수 있음
+즉, 프로젝트 P-1을 위해 가상 환경 V-1을 만든 다음 파이썬 2.7 버전을 설치하고, 프로젝트 P-2를 위해 가상 환경 V-2를 만든 다음 파이썬 3.8버전을 설치해서 사용 가능
+
+<img width="579" alt="image" src="https://user-images.githubusercontent.com/76911564/160053559-d573e857-6eec-4f89-bf29-8c0e98c1ec96.png">
+
+
+2. 가상환경 디렉터리 생성
+
+가상환경을 생성할 임의의 디렉토리 지정
+
+3. 가상환경 생성하기
+
+명령에서 python -m venv는 파이썬 모듈 중 venv라는 모듈을 사용한다는 의미
+그 뒤의 myproject는 여러분이 생성할 가상 환경의 이름
+
+![image](https://user-images.githubusercontent.com/76911564/160054407-bccc0403-5927-41d6-8b4f-29c9c2e0563a.png)
+
+명령이 정상적으로 실행된 경우 수순 2에서 지정한 디렉터리 아래에 myproject라는 디렉터리가 생성되며 이 폴더가 가상환경이 됨
+
+4. 가상환경진입하기
+
+생성한 가상 환경 폴더 > Scripts > activate 실행
+
+![image](https://user-images.githubusercontent.com/76911564/160054770-f948311d-012b-4bd7-b381-390510d5ec86.png)
+
+왼쪽에 (프로젝트이름) 이라는 프롬프트가 추가되서 표시되면 정상적으로 가상환경 진입
+
+![image](https://user-images.githubusercontent.com/76911564/160054796-95f6d16d-07b6-4922-8447-b2a31dc6720e.png)
+
+5. 가상환경 벗어나기
+
+가상환경에 진입한 상태에서 deactivate 실행
+
+![image](https://user-images.githubusercontent.com/76911564/160055027-d86802f3-a79c-446d-ab7e-1a0b4a29772a.png)
+
+
+
+
+# Flask 설치
+
+1. 가상환경 진입
+
+생성한 가상 환경 폴더 > Scripts > activate 실행
+
+2. 가상 환경에서 플라스크 설치하기
+
+진입한 가상환경에서 pip install Flask 실행
+
+![image](https://user-images.githubusercontent.com/76911564/160055248-283c2dbe-4844-4d92-a8e3-dbf79ed74c1e.png)
+
 
